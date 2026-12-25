@@ -147,7 +147,7 @@ async def send_message_with_retry(chat, content):
 
 def get_gemini_tools(mcp_tools):
     declarations = []
-    blocked_tools = {"remove_from_cart"}
+    blocked_tools = set()
 
     for tool in mcp_tools:
         if tool.name in blocked_tools:
