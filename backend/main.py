@@ -8,7 +8,8 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 from fastapi.middleware.cors import CORSMiddleware
 
-from backend.database import get_connection
+from backend.database import get_connection, init_db
+from backend.seed import seed_database
 from backend.auth import (
     hash_password,
     verify_password,
@@ -39,6 +40,14 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+@app.on_event("startup")
+def startup_event():
+    print("Initializing Twiggy database...")
+
+    init_db()
+    seed_database()
+
+    print("Twiggy database initialized successfully!")
 def normalize_allergens(value):
     if not value:
         return set()
