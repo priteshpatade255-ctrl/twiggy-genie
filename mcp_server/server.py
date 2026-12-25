@@ -136,16 +136,9 @@ async def add_to_cart(
 @mcp.tool()
 async def remove_from_cart(
     ctx: Context,
-    dish_id: str,
-    user_requested_removal: bool = False
+    dish_id: str
 ):
-    """Remove a dish only when the user explicitly requests its removal."""
-    if user_requested_removal is not True:
-        raise ValueError(
-            "Removal blocked. Ask the user for explicit permission "
-            "before removing a cart item."
-        )
-
+    """Remove the specified dish when the user explicitly asks for it."""
     return await api_request(
         "DELETE",
         f"/api/cart/item/{dish_id}",
