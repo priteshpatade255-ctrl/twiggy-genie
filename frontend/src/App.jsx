@@ -12,6 +12,8 @@ function App() {
  const [name, setName] = useState('')
  const [city, setCity] = useState('')
  const [address, setAddress] = useState('')
+ const [email, setEmail] = useState('')
+ const [password, setPassword] = useState('')
 
   const [messages, setMessages] = useState([])
   const [message, setMessage] = useState('')
