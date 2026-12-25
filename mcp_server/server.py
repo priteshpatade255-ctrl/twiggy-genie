@@ -2,12 +2,13 @@
 import httpx
 from mcp.server.fastmcp import FastMCP, Context
 
-API_BASE_URL = "http://127.0.0.1:8000"
+API_BASE_URL = "https://twiggy-genie-backend-pvu6.onrender.com"
 
 mcp = FastMCP("Twiggy Genie")
 
-mcp.settings.host = "127.0.0.1"
-mcp.settings.port = 8001
+import os
+mcp.settings.host = "0.0.0.0"
+mcp.settings.port = int(os.environ.get("PORT", 8001))
 mcp.settings.streamable_http_path = "/mcp"
 
 
