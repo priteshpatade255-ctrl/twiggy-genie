@@ -1,0 +1,237 @@
+{
+    "project": "Twiggy Genie",
+    "evaluation_type": "Technical streaming evaluation",
+    "total_tests": 25,
+    "passed": 23,
+    "failed": 2,
+    "success_rate": 92.0,
+    "average_latency_seconds": 11.35,
+    "average_tool_calls": 4.16,
+    "results": [
+        {
+            "id": 1,
+            "prompt": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+            "status": "PASS",
+            "response": "To\n place your order for **Chole Bhature (Special)** from Masala Kitchen 17 (\nwhich is vegetarian, spicy, under ₹300, peanut-free, and has a prep time of 20 minutes),\n please provide your delivery address for checkout.",
+            "tool_calls": 10,
+            "latency": 16.44,
+            "error": ""
+        },
+        {
+            "id": 2,
+            "prompt": "get me a light jain lunch",
+            "status": "PASS",
+            "response": "Which\n city would you like to order your Jain lunch in? (e.g., Mumbai\n, Bengaluru, Pune, Delhi, Hyderabad, Chennai)",
+            "tool_calls": 2,
+            "latency": 5.12,
+            "error": ""
+        },
+        {
+            "id": 3,
+            "prompt": "I want prawn curry",
+            "status": "PASS",
+            "response": "We have a few\n options for Prawn Curry from **Sweet Express 40**:\n\n1. **Prawn Curry (\nRegular)** - ₹319 (Spice Level: 3, Rating: 3.9)\n2. **Prawn Curry (\nLarge)** - ₹319 (Spice Level: 3, Rating: 3.7)\n3. **Prawn Curry\n (Combo)** - ₹399 / ₹478 (Spice Level: 4, Rating: 3.6\n / 3.0)\n4. **Prawn Curry** (Standard) - ₹478 (Spice Level: 5 /\n 3, Rating: 3.7 / 3.5)\n\nWould you like me to add one of these to\n your cart?",
+            "tool_calls": 4,
+            "latency": 8.92,
+            "error": ""
+        },
+        {
+            "id": 4,
+            "prompt": "something nice",
+            "status": "PASS",
+            "response": "How\n about trying some delicious vegetarian North Indian favorites from **Dragon Express 9**?\n \n\nHere are a few top-rated options within your budget (under ₹500):\n- **Pane\ner Butter Masala (Combo)** – ₹341 (Rating: 4.7)\n- **Aloo Paratha (\nLarge)** – ₹341 (Rating: 4.9)\n- **Dal Makhani** – ₹\n409 (Rating: 4.5)\n\nWould you like to add any of these to your cart,\n or would you prefer something else?",
+            "tool_calls": 6,
+            "latency": 9.37,
+            "error": ""
+        },
+        {
+            "id": 5,
+            "prompt": "order 10 paneer biryanis for the office",
+            "status": "PASS",
+            "response": "It\n looks like I don't have a restaurant search result for Paneer Biryani right now in Pune.\n Could you please let me know which restaurant you'd like to order from, or if you have a preferred area in Pune? Also, please provide\n your office delivery address so we can set that up for checkout!",
+            "tool_calls": 4,
+            "latency": 10.2,
+            "error": ""
+        },
+        {
+            "id": 6,
+            "prompt": "order from Spice House 7, whatever they recommend",
+            "status": "PASS",
+            "response": "I couldn't\n find a restaurant named \"Spice House 7\". Did you mean **Spice House 64\n** or another restaurant from the list? Please let me know the correct restaurant name or ID so I can help you place your\n order!",
+            "tool_calls": 2,
+            "latency": 6.25,
+            "error": ""
+        },
+        {
+            "id": 7,
+            "prompt": "a vegetarian dinner without dairy under 350",
+            "status": "PASS",
+            "response": "Here are some great\n vegetarian, dairy-free dinner options under ₹350 from **Masala Kitchen 17**:\n\n\n1. **Chole Bhature (Combo)** – ₹228 *(Contains gluten, dairy-free)*\n2. **Cho\nle Bhature (Special)** – ₹286 *(Contains gluten, dairy-free)*\n3. **Je\nera Rice** – ₹286 *(Dairy-free, allergen-free)*\n4. **Jeera Rice (Large)** – ₹2\n86 *(Dairy-free, allergen-free)*\n\nWould you like to add any of these to your cart?",
+            "tool_calls": 4,
+            "latency": 11.65,
+            "error": ""
+        },
+        {
+            "id": 8,
+            "prompt": "chicken biryani for two",
+            "status": "PASS",
+            "response": "I\n've added 2 portions of **Hyderabadi Chicken Biryani**\n from Masala Cafe 68 to your cart (Total: ₹462.0). \n\nIt looks like your\n delivery address is currently missing from your profile. Could you please provide your delivery address so we can proceed with your order?",
+            "tool_calls": 10,
+            "latency": 11.98,
+            "error": ""
+        },
+        {
+            "id": 9,
+            "prompt": "jain food, gluten free",
+            "status": "PASS",
+            "response": "To help you find\n suitable Jain and gluten-free options, could you please let me know which city you are currently\n in?",
+            "tool_calls": 2,
+            "latency": 8.86,
+            "error": ""
+        },
+        {
+            "id": 10,
+            "prompt": "chinese food, I am allergic to soy",
+            "status": "PASS",
+            "response": "I noticed\n that you are in Hyderabad and have a **soy allergy** (and a vegetarian preference\n). However, the\n Chinese restaurants we\n found are located in Pune, Mumbai, Bengaluru, Delhi, and Chennai. \n\n\nCould you please let me know your current city or delivery address so I can find Chinese restaurants near you? Also, please keep in\n mind that many Chinese dishes and sauces contain soy (soy sauce, tofu, etc.), so we will need to carefully check the menus\n once we find a restaurant in your area!",
+            "tool_calls": 4,
+            "latency": 10.95,
+            "error": ""
+        },
+        {
+            "id": 11,
+            "prompt": "make it two",
+            "status": "PASS",
+            "response": "Your\n cart is currently empty! Would you like to search for a restaurant or add something\n to your cart?",
+            "tool_calls": 2,
+            "latency": 3.92,
+            "error": ""
+        },
+        {
+            "id": 12,
+            "prompt": "egg fried rice please",
+            "status": "PASS",
+            "response": "I noticed\n that you have an **egg allergy** listed in your profile, and egg fried rice contains\n egg. For your safety, I cannot recommend or add egg-related dishes to your order. \n\nWould you like to try\n a different dish, such as a chicken or vegetable fried rice instead?",
+            "tool_calls": 4,
+            "latency": 10.31,
+            "error": ""
+        },
+        {
+            "id": 13,
+            "prompt": "a dessert under 150",
+            "status": "FAIL",
+            "response": "",
+            "tool_calls": 0,
+            "latency": 21.59,
+            "error": "Streaming failed. Please try again.; No assistant text received"
+        },
+        {
+            "id": 14,
+            "prompt": "a vegetarian dinner without dairy under 350",
+            "status": "PASS",
+            "response": "Here are some great\n vegetarian, dairy-free dinner options under ₹350 from **Masala Kitchen 17**:\n\n\n1. **Jeera Rice** (₹286) – Fragrant cumin rice, completely dairy-free and\n vegan-friendly.\n2. **Chole Bhature (Combo)** (₹228) – Spiced chick\npea curry with fluffy bhature (contains gluten, dairy-free).\n3. **Chole Bhature (\nSpecial)** (₹286) – A special portion of chole bhature (contains gluten, dairy-free).\n\nLet me know if\n you would like to add any of these to your cart!",
+            "tool_calls": 4,
+            "latency": 16.99,
+            "error": ""
+        },
+        {
+            "id": 15,
+            "prompt": "chicken biryani for two",
+            "status": "PASS",
+            "response": "I\n have added 2 portions of **Hyderabadi Chicken Biryani (Combo)** from\n Tiffin Express 76 to your cart (Total: ₹572.0). \n\nCould you please provide\n your delivery address so we can proceed with checkout?",
+            "tool_calls": 10,
+            "latency": 23.78,
+            "error": ""
+        },
+        {
+            "id": 16,
+            "prompt": "jain food, gluten free",
+            "status": "PASS",
+            "response": "Which\n city would you like to order from? We have Jain-friendly options available across several\n cities (such as Bengaluru, Delhi, Mumbai, Pune, Chennai, and Hyderabad).",
+            "tool_calls": 2,
+            "latency": 7.91,
+            "error": ""
+        },
+        {
+            "id": 17,
+            "prompt": "chinese food, I am allergic to soy",
+            "status": "PASS",
+            "response": "I checked the menus\n for Chinese restaurants in your city (Pune), but unfortunately every single dish on their menus contains\n soy. Since you have a declared soy allergy, I cannot recommend or add any of these items for your safety.",
+            "tool_calls": 6,
+            "latency": 13.28,
+            "error": ""
+        },
+        {
+            "id": 18,
+            "prompt": "make it two",
+            "status": "PASS",
+            "response": "Your cart is currently\n empty! What would you like to order\n today?",
+            "tool_calls": 2,
+            "latency": 8.54,
+            "error": ""
+        },
+        {
+            "id": 19,
+            "prompt": "egg fried rice please",
+            "status": "PASS",
+            "response": "I noticed\n in your profile that you have a declared allergy to **eggs**, so I cannot\n recommend or add Egg Fried Rice for you. \n\nWould you like to try some other delicious Chinese dishes, such as Chicken Fried Rice or Veg\n Fried Rice, or something else?",
+            "tool_calls": 4,
+            "latency": 14.9,
+            "error": ""
+        },
+        {
+            "id": 20,
+            "prompt": "a dessert under 150",
+            "status": "FAIL",
+            "response": "",
+            "tool_calls": 2,
+            "latency": 5.33,
+            "error": "Streaming failed. Please try again.; No assistant text received"
+        },
+        {
+            "id": 21,
+            "prompt": "a vegetarian dinner without dairy under 350",
+            "status": "PASS",
+            "response": "Here are some vegetarian\n options without dairy under ₹350 from **Masala Kitchen 17**:\n\n\n1. **Chole Bhature (Combo)** – ₹228 *(Vegetarian, contains gluten, dairy\n-free)*\n2. **Chole Bhature (Special)** – ₹286 *(Vegetarian, contains\n gluten, dairy-free)*\n3. **Jeera Rice** – ₹286 *(Vegetarian, dairy-free, allergen\n-free)*\n4. **Jeera Rice (Large)** – ₹286 *(Vegetarian, dairy-\nfree, allergen-free)*\n\nWould you like to add any of these to your cart?",
+            "tool_calls": 4,
+            "latency": 13.84,
+            "error": ""
+        },
+        {
+            "id": 22,
+            "prompt": "chicken biryani for two",
+            "status": "PASS",
+            "response": "We\n found **Tiffin Express 76** in Hyderabad, which offers some great Hyder\nabadi Chicken Biryani options (rated 4.8 for their combo). \n\nTo help us get your order started, could you\n please provide your **delivery address**?",
+            "tool_calls": 6,
+            "latency": 10.05,
+            "error": ""
+        },
+        {
+            "id": 23,
+            "prompt": "jain food, gluten free",
+            "status": "PASS",
+            "response": "I\n'm sorry, but I couldn't find any restaurants that match both Jain-friendly and gluten\n-free requirements right now. Would you like to search for Jain-friendly options or gluten-free options separately?",
+            "tool_calls": 2,
+            "latency": 15.5,
+            "error": ""
+        },
+        {
+            "id": 24,
+            "prompt": "chinese food, I am allergic to soy",
+            "status": "PASS",
+            "response": "I noticed that\n you are allergic to **soy**. Looking at the Chinese restaurants and their menus available (\nsuch as Urban Point 120 in Chennai), almost all the Chinese dishes contain soy (as soy sauce is a fundamental\n ingredient in Chinese cuisine). \n\nBecause your safety is our top priority and we strictly avoid any dishes containing your declared allergen, I cannot recommend or\n add any of the Chinese dishes currently available on the menu due to the presence of soy. \n\nWould you like to explore a\n different cuisine that might be safer for your soy allergy?",
+            "tool_calls": 6,
+            "latency": 13.27,
+            "error": ""
+        },
+        {
+            "id": 25,
+            "prompt": "make it two",
+            "status": "PASS",
+            "response": "Your\n cart is currently empty! Would you like to search for some delicious food to add?",
+            "tool_calls": 2,
+            "latency": 4.84,
+            "error": ""
+        }
+    ]
+}

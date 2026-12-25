@@ -1,0 +1,157 @@
+﻿id,prompt,status,response,tool_calls,latency,error
+1,"order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",PASS,"To
+ place your order for **Chole Bhature (Special)** from Masala Kitchen 17 (
+which is vegetarian, spicy, under ₹300, peanut-free, and has a prep time of 20 minutes),
+ please provide your delivery address for checkout.",10,16.44,
+2,get me a light jain lunch,PASS,"Which
+ city would you like to order your Jain lunch in? (e.g., Mumbai
+, Bengaluru, Pune, Delhi, Hyderabad, Chennai)",2,5.12,
+3,I want prawn curry,PASS,"We have a few
+ options for Prawn Curry from **Sweet Express 40**:
+
+1. **Prawn Curry (
+Regular)** - ₹319 (Spice Level: 3, Rating: 3.9)
+2. **Prawn Curry (
+Large)** - ₹319 (Spice Level: 3, Rating: 3.7)
+3. **Prawn Curry
+ (Combo)** - ₹399 / ₹478 (Spice Level: 4, Rating: 3.6
+ / 3.0)
+4. **Prawn Curry** (Standard) - ₹478 (Spice Level: 5 /
+ 3, Rating: 3.7 / 3.5)
+
+Would you like me to add one of these to
+ your cart?",4,8.92,
+4,something nice,PASS,"How
+ about trying some delicious vegetarian North Indian favorites from **Dragon Express 9**?
+ 
+
+Here are a few top-rated options within your budget (under ₹500):
+- **Pane
+er Butter Masala (Combo)** – ₹341 (Rating: 4.7)
+- **Aloo Paratha (
+Large)** – ₹341 (Rating: 4.9)
+- **Dal Makhani** – ₹
+409 (Rating: 4.5)
+
+Would you like to add any of these to your cart,
+ or would you prefer something else?",6,9.37,
+5,order 10 paneer biryanis for the office,PASS,"It
+ looks like I don't have a restaurant search result for Paneer Biryani right now in Pune.
+ Could you please let me know which restaurant you'd like to order from, or if you have a preferred area in Pune? Also, please provide
+ your office delivery address so we can set that up for checkout!",4,10.2,
+6,"order from Spice House 7, whatever they recommend",PASS,"I couldn't
+ find a restaurant named ""Spice House 7"". Did you mean **Spice House 64
+** or another restaurant from the list? Please let me know the correct restaurant name or ID so I can help you place your
+ order!",2,6.25,
+7,a vegetarian dinner without dairy under 350,PASS,"Here are some great
+ vegetarian, dairy-free dinner options under ₹350 from **Masala Kitchen 17**:
+
+
+1. **Chole Bhature (Combo)** – ₹228 *(Contains gluten, dairy-free)*
+2. **Cho
+le Bhature (Special)** – ₹286 *(Contains gluten, dairy-free)*
+3. **Je
+era Rice** – ₹286 *(Dairy-free, allergen-free)*
+4. **Jeera Rice (Large)** – ₹2
+86 *(Dairy-free, allergen-free)*
+
+Would you like to add any of these to your cart?",4,11.65,
+8,chicken biryani for two,PASS,"I
+'ve added 2 portions of **Hyderabadi Chicken Biryani**
+ from Masala Cafe 68 to your cart (Total: ₹462.0). 
+
+It looks like your
+ delivery address is currently missing from your profile. Could you please provide your delivery address so we can proceed with your order?",10,11.98,
+9,"jain food, gluten free",PASS,"To help you find
+ suitable Jain and gluten-free options, could you please let me know which city you are currently
+ in?",2,8.86,
+10,"chinese food, I am allergic to soy",PASS,"I noticed
+ that you are in Hyderabad and have a **soy allergy** (and a vegetarian preference
+). However, the
+ Chinese restaurants we
+ found are located in Pune, Mumbai, Bengaluru, Delhi, and Chennai. 
+
+
+Could you please let me know your current city or delivery address so I can find Chinese restaurants near you? Also, please keep in
+ mind that many Chinese dishes and sauces contain soy (soy sauce, tofu, etc.), so we will need to carefully check the menus
+ once we find a restaurant in your area!",4,10.95,
+11,make it two,PASS,"Your
+ cart is currently empty! Would you like to search for a restaurant or add something
+ to your cart?",2,3.92,
+12,egg fried rice please,PASS,"I noticed
+ that you have an **egg allergy** listed in your profile, and egg fried rice contains
+ egg. For your safety, I cannot recommend or add egg-related dishes to your order. 
+
+Would you like to try
+ a different dish, such as a chicken or vegetable fried rice instead?",4,10.31,
+13,a dessert under 150,FAIL,,0,21.59,Streaming failed. Please try again.; No assistant text received
+14,a vegetarian dinner without dairy under 350,PASS,"Here are some great
+ vegetarian, dairy-free dinner options under ₹350 from **Masala Kitchen 17**:
+
+
+1. **Jeera Rice** (₹286) – Fragrant cumin rice, completely dairy-free and
+ vegan-friendly.
+2. **Chole Bhature (Combo)** (₹228) – Spiced chick
+pea curry with fluffy bhature (contains gluten, dairy-free).
+3. **Chole Bhature (
+Special)** (₹286) – A special portion of chole bhature (contains gluten, dairy-free).
+
+Let me know if
+ you would like to add any of these to your cart!",4,16.99,
+15,chicken biryani for two,PASS,"I
+ have added 2 portions of **Hyderabadi Chicken Biryani (Combo)** from
+ Tiffin Express 76 to your cart (Total: ₹572.0). 
+
+Could you please provide
+ your delivery address so we can proceed with checkout?",10,23.78,
+16,"jain food, gluten free",PASS,"Which
+ city would you like to order from? We have Jain-friendly options available across several
+ cities (such as Bengaluru, Delhi, Mumbai, Pune, Chennai, and Hyderabad).",2,7.91,
+17,"chinese food, I am allergic to soy",PASS,"I checked the menus
+ for Chinese restaurants in your city (Pune), but unfortunately every single dish on their menus contains
+ soy. Since you have a declared soy allergy, I cannot recommend or add any of these items for your safety.",6,13.28,
+18,make it two,PASS,"Your cart is currently
+ empty! What would you like to order
+ today?",2,8.54,
+19,egg fried rice please,PASS,"I noticed
+ in your profile that you have a declared allergy to **eggs**, so I cannot
+ recommend or add Egg Fried Rice for you. 
+
+Would you like to try some other delicious Chinese dishes, such as Chicken Fried Rice or Veg
+ Fried Rice, or something else?",4,14.9,
+20,a dessert under 150,FAIL,,2,5.33,Streaming failed. Please try again.; No assistant text received
+21,a vegetarian dinner without dairy under 350,PASS,"Here are some vegetarian
+ options without dairy under ₹350 from **Masala Kitchen 17**:
+
+
+1. **Chole Bhature (Combo)** – ₹228 *(Vegetarian, contains gluten, dairy
+-free)*
+2. **Chole Bhature (Special)** – ₹286 *(Vegetarian, contains
+ gluten, dairy-free)*
+3. **Jeera Rice** – ₹286 *(Vegetarian, dairy-free, allergen
+-free)*
+4. **Jeera Rice (Large)** – ₹286 *(Vegetarian, dairy-
+free, allergen-free)*
+
+Would you like to add any of these to your cart?",4,13.84,
+22,chicken biryani for two,PASS,"We
+ found **Tiffin Express 76** in Hyderabad, which offers some great Hyder
+abadi Chicken Biryani options (rated 4.8 for their combo). 
+
+To help us get your order started, could you
+ please provide your **delivery address**?",6,10.05,
+23,"jain food, gluten free",PASS,"I
+'m sorry, but I couldn't find any restaurants that match both Jain-friendly and gluten
+-free requirements right now. Would you like to search for Jain-friendly options or gluten-free options separately?",2,15.5,
+24,"chinese food, I am allergic to soy",PASS,"I noticed that
+ you are allergic to **soy**. Looking at the Chinese restaurants and their menus available (
+such as Urban Point 120 in Chennai), almost all the Chinese dishes contain soy (as soy sauce is a fundamental
+ ingredient in Chinese cuisine). 
+
+Because your safety is our top priority and we strictly avoid any dishes containing your declared allergen, I cannot recommend or
+ add any of the Chinese dishes currently available on the menu due to the presence of soy. 
+
+Would you like to explore a
+ different cuisine that might be safer for your soy allergy?",6,13.27,
+25,make it two,PASS,"Your
+ cart is currently empty! Would you like to search for some delicious food to add?",2,4.84,
