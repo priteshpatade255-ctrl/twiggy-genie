@@ -1,12 +1,23 @@
-
+import os
 import httpx
 from mcp.server.fastmcp import FastMCP, Context
+from mcp.server.transport_security import TransportSecuritySettings
 
 API_BASE_URL = "https://twiggy-genie-backend-pvu6.onrender.com"
 
-mcp = FastMCP("Twiggy Genie")
+mcp = FastMCP(
+    "Twiggy Genie",
+    transport_security=TransportSecuritySettings(
+        enable_dns_rebinding_protection=True,
+        allowed_hosts=[
+            "twiggy-genie-mcp-8a2f.onrender.com"
+        ],
+        allowed_origins=[
+            "https://twiggy-genie-mcp-8a2f.onrender.com"
+        ]
+    )
+)
 
-import os
 mcp.settings.host = "0.0.0.0"
 mcp.settings.port = int(os.environ.get("PORT", 8001))
 mcp.settings.streamable_http_path = "/mcp"
