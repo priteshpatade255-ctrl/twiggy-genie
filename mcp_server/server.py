@@ -138,13 +138,19 @@ async def remove_from_cart(
     ctx: Context,
     dish_id: str
 ):
-    """Remove the specified dish when the user explicitly asks for it."""
+    """
+    REMOVE an existing item from the user's cart.
+    IMPORTANT:
+    - Use this tool whenever the user says remove, delete,
+      or take out an item from the cart.
+    - NEVER call add_to_cart when the user asks to remove an item.
+    - First identify the correct dish_id from view_cart.
+    """
     return await api_request(
         "DELETE",
         f"/api/cart/item/{dish_id}",
         ctx
     )
-
 
 @mcp.tool()
 async def view_cart(ctx: Context):
