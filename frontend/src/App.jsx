@@ -8,8 +8,10 @@ function App() {
     localStorage.getItem('twiggy_token') || ''
   )
 
-  const [email, setEmail] = useState('')
-  const [password, setPassword] = useState('')
+ const [isSignup, setIsSignup] = useState(false)
+ const [name, setName] = useState('')
+ const [city, setCity] = useState('')
+ const [address, setAddress] = useState('')
 
   const [messages, setMessages] = useState([])
   const [message, setMessage] = useState('')
@@ -48,7 +50,43 @@ function App() {
     fetchLatestOrder()
   }
 }, [token])
+  async function signup(event) {
+  event.preventDefault()
+  setLoginLoading(true)
+  setLoginError('')
 
+  try {
+    const response = await fetch(`${API_URL}/api/auth/signup`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        name,
+        email,
+        password,
+        city,
+        address,
+        diet: 'veg',
+        default_budget: 500
+      })
+    })
+
+    const data = await response.json()
+
+    if (!response.ok) {
+      throw new Error(data.detail || 'Signup failed')
+    }
+
+    localStorage.setItem('twiggy_token', data.token)
+    setToken(data.token)
+    setLoginError('')
+  } catch (error) {
+    setLoginError(error.message)
+  } finally {
+    setLoginLoading(false)
+  }
+}
   async function login(event) {
     event.preventDefault()
     setLoginLoading(true)
@@ -606,39 +644,90 @@ async function simulateNextStatus() {
             Your AI-powered food ordering assistant
           </p>
 
-          <form onSubmit={login}>
-            <label>Email address</label>
-            <input
-              type="email"
-              placeholder="Enter your email"
-              value={email}
-              onChange={event => setEmail(event.target.value)}
-              required
-            />
+         <form onSubmit={isSignup ? signup : login}>
+  {isSignup && (
+    <>
+      <label>Full Name</label>
+      <input
+        type="text"
+        placeholder="Enter your name"
+        value={name}
+        onChange={e => setName(e.target.value)}
+        required
+      />
 
-            <label>Password</label>
-            <input
-              type="password"
-              placeholder="Enter your password"
-              value={password}
-              onChange={event => setPassword(event.target.value)}
-              required
-            />
+      <label>City</label>
+      <input
+        type="text"
+        placeholder="Enter your city"
+        value={city}
+        onChange={e => setCity(e.target.value)}
+        required
+      />
 
-            {loginError && (
-              <p className="error-message">
-                {loginError}
-              </p>
-            )}
+      <label>Delivery Address</label>
+      <input
+        type="text"
+        placeholder="Enter your address (optional)"
+        value={address}
+        onChange={e => setAddress(e.target.value)}
+      />
+    </>
+  )}
 
-            <button
-              type="submit"
-              className="login-button"
-              disabled={loginLoading}
-            >
-              {loginLoading ? 'Logging in...' : 'Login'}
-            </button>
-          </form>
+  <label>Email address</label>
+  <input
+    type="email"
+    placeholder="Enter your email"
+    value={email}
+    onChange={e => setEmail(e.target.value)}
+    required
+  />
+
+  <label>Password</label>
+  <input
+    type="password"
+    placeholder="Enter your password"
+    value={password}
+    onChange={e => setPassword(e.target.value)}
+    minLength={6}
+    required
+  />
+
+  {loginError && (
+    <p className="error-message">{loginError}</p>
+  )}
+
+  <button
+    type="submit"
+    className="login-button"
+    disabled={loginLoading}
+  >
+    {loginLoading
+      ? 'Please wait...'
+      : isSignup ? 'Create Account' : 'Login'}
+  </button>
+
+  <p style={{ textAlign: 'center', marginTop: '15px' }}>
+    {isSignup ? 'Already have an account?' : "Don't have an account?"}
+    <button
+      type="button"
+      onClick={() => {
+        setIsSignup(!isSignup)
+        setLoginError('')
+      }}
+      style={{
+        border: 'none',
+        background: 'none',
+        color: '#ff851b',
+        cursor: 'pointer',
+        fontWeight: 'bold'
+      }}
+    >
+      {isSignup ? 'Login' : 'Sign Up'}
+    </button>
+  </p>
+</form>
         </div>
       </div>
     )
