@@ -16,7 +16,7 @@ from mcp.client.streamable_http import streamablehttp_client
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 load_dotenv(PROJECT_ROOT / ".env", override=True)
 
-MCP_URL = "http://127.0.0.1:8001/mcp"
+MCP_URL = os.getenv("MCP_URL", "https://twiggy-genie-mcp-8a2f.onrender.com/mcp")
 MODEL = "gemini-3.5-flash-lite"
 
 MAX_TOOL_ROUNDS = 8
