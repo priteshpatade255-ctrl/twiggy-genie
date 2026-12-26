@@ -1,19 +1,25 @@
+
 import os
 import httpx
 from mcp.server.fastmcp import FastMCP, Context
 from mcp.server.transport_security import TransportSecuritySettings
 
-API_BASE_URL = "https://twiggy-genie-backend-pvu6.onrender.com"
+# Local backend API
+API_BASE_URL = "http://127.0.0.1:8000"
 
 mcp = FastMCP(
     "Twiggy Genie",
     transport_security=TransportSecuritySettings(
         enable_dns_rebinding_protection=True,
         allowed_hosts=[
-            "twiggy-genie-mcp-8a2f.onrender.com"
+            "twiggy-genie-mcp-8a2f.onrender.com",
+            "127.0.0.1:8001",
+            "localhost:8001"
         ],
         allowed_origins=[
-            "https://twiggy-genie-mcp-8a2f.onrender.com"
+            "https://twiggy-genie-mcp-8a2f.onrender.com",
+            "http://127.0.0.1:8001",
+            "http://localhost:8001"
         ]
     )
 )
@@ -118,19 +124,52 @@ async def add_to_cart(
     dish_id: str,
     quantity: int = 1
 ):
-    """Add a dish to the user's shopping cart."""
+    """
+    Add a dish only if it satisfies the user's dietary and allergen restrictions.
+    Backend validates restrictions before adding the dish.
+    Expected safety rejections are returned as normal results, not technical errors.
+    """
     if quantity < 1:
         raise ValueError("Quantity must be at least 1.")
 
-    return await api_request(
-        "POST",
-        "/api/cart/add",
-        ctx,
-        json={
-            "dish_id": dish_id,
-            "quantity": quantity
+    try:
+        result = await api_request(
+            "POST",
+            "/api/cart/add",
+            ctx,
+            json={
+                "dish_id": dish_id,
+                "quantity": quantity
+            }
+        )
+
+        return {
+            "added": True,
+            "message": "Dish added to cart successfully.",
+            "result": result
         }
-    )
+
+    except ValueError as error:
+        error_text = str(error).lower()
+
+        expected_rejections = [
+            "dish contains your allergen",
+            "violates",
+            "not jain friendly",
+            "restaurant is closed"
+        ]
+
+        if (
+            "commerce api error (400)" in error_text
+            and any(reason in error_text for reason in expected_rejections)
+        ):
+            return {
+                "added": False,
+                "message": "Dish was not added to cart because it violates a safety or dietary restriction.",
+                "reason": str(error)
+            }
+
+        raise
 
 
 @mcp.tool()
@@ -151,6 +190,7 @@ async def remove_from_cart(
         f"/api/cart/item/{dish_id}",
         ctx
     )
+
 
 @mcp.tool()
 async def view_cart(ctx: Context):
@@ -213,5 +253,6 @@ async def cancel_order(ctx: Context, order_id: int):
 
 if __name__ == "__main__":
     print("Starting Twiggy Genie MCP Server...")
+    print("Backend API: http://127.0.0.1:8000")
     print("MCP endpoint: http://127.0.0.1:8001/mcp")
     mcp.run(transport="streamable-http")
