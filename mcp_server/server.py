@@ -256,6 +256,6 @@ async def cancel_order(ctx: Context, order_id: int):
 
 if __name__ == "__main__":
     print("Starting Twiggy Genie MCP Server...")
-    print("Backend API: http://127.0.0.1:8000")
+    print(f"Backend API: {API_BASE_URL}")
     print("MCP endpoint: http://127.0.0.1:8001/mcp")
     mcp.run(transport="streamable-http")
